@@ -1,0 +1,234 @@
+            :root {
+            --bg: #002200;       /* verde oscuro */
+            --card: #003300;     /* verde más claro para secciones */
+            --accent: #ffd700;   /* dorado */
+            --muted: #a8d5a2;    /* verde claro apagado */
+            --text: #f5f5f5;     /* blanco suave */
+            --red: #ff0000;      /* rojo vivo */
+            --green: #00cc44;    /* verde brillante */
+        }
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            background: radial-gradient(circle at center, #001500, #000);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+        .site-header {
+            background: linear-gradient(90deg, #003300, #001a00);
+            border-bottom: 3px solid var(--accent);
+            padding: 15px 0;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.9);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent);
+            text-shadow: 0 0 10px rgba(255,215,0,0.8);
+        }
+
+        .logo a {
+            color: var(--accent);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .logo .bm {
+            color: var(--accent);
+        }
+
+        .logo .bet {
+            color: #00ff88;
+        }
+
+        .logo a:hover,
+        .logo a:active,
+        .logo a:visited {
+            color: var(--accent);
+        }
+
+        /* NAV */
+        .main-nav a {
+            color: var(--text);
+            text-decoration: none;
+            margin-left: 20px;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            background: var(--green);
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        /* FORMULARIO */
+        form {
+            width: 100%;
+            max-width: 450px;
+            background: var(--card);
+            padding: 40px;
+            border-radius: 12px;
+            border: 3px solid var(--accent);
+            box-shadow: 0 0 20px rgba(0,255,100,0.3);
+        }
+
+        h2 {
+            color: var(--accent);
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+            font-family: 'Georgia', serif;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: var(--muted);
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid var(--muted);
+            border-radius: 6px;
+            background: rgba(0, 0, 0, 0.2);
+            color: var(--text);
+            font-size: 16px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            border-color: var(--accent);
+            outline: none;
+            box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+        }
+
+        .remember-me,
+        .forget-pass,
+        .non-account {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .remember-me {
+            gap: 10px;
+        }
+
+        input[type="checkbox"] {
+            accent-color: var(--green);
+            transform: scale(1.2);
+        }
+
+        .forget-pass a,
+        .non-account a {
+            color: var(--green);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .forget-pass a:hover,
+        .non-account a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .non-account {
+            margin-top: 20px;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        /* BOTÓN estilo ficha */
+        .boton {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(45deg, var(--green), #003500);
+            color: #fff;
+            text-shadow: 0 0 6px #000;
+            border: 2px solid var(--accent);
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            margin-top: 20px;
+        }
+
+        .boton:hover {
+            background: linear-gradient(45deg, #00ff66, #009933);
+            transform: scale(1.03);
+        }
+
+        .site-footer {
+            background: linear-gradient(90deg, #001a00, #003300);
+            border-top: 3px solid var(--accent);
+            padding: 20px 0;
+            text-align: center;
+            position: center;
+            color: var(--muted);
+            font-size: 14px;
+            box-shadow: 0 -2px 15px rgba(0, 0, 0, 0.9);
+        }
+        
